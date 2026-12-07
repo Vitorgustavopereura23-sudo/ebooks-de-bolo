@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 E-books para quem vende bolos | Receitas, Gestão e Vendas</title>
+<meta name="description" content="Pacote com 3 e-books em PDF para quem está começando ou já vende bolos: 12 receitas para vender, como calcular custo e preço, e como divulgar e conquistar clientes. R$ 19,00 com acesso imediato.">
+<meta property="og:title" content="3 E-books para quem vende bolos — R$ 19,00">
+<meta property="og:description" content="Receitas para vender, gestão de custos e preço, e divulgação. Em PDF, para ler no celular.">
+<meta property="og:image" content="pacote.jpg">
+
+<!-- Meta Pixel: Pixel Ebooks Bolo -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1528473319155501');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'3 E-books Bolos',value:19.00,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1528473319155501&ev=PageView&noscript=1" alt=""></noscript>
+
+<style>
+:root{
+  --creme:#fbf6ef; --papel:#ffffff; --chocolate:#3b2418; --texto:#4a3a31; --suave:#7a6a60;
+  --framboesa:#b3204a; --framboesa-escura:#8f1639; --verde:#2f6b3a; --azul:#1f6d7a;
+  --linha:#eadfd2; --raio:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--texto);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--chocolate);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(1.9rem,5vw,2.8rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.5rem,3.6vw,2rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+section{padding:56px 0}
+.faixa{background:var(--papel);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.rotulo{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--framboesa);margin-bottom:10px}
+
+/* Topo */
+.topo{padding:14px 0;border-bottom:1px solid var(--linha);background:var(--papel)}
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{font-weight:800;color:var(--chocolate);font-size:1rem}
+.topo a.mini{font-size:.9rem;color:var(--framboesa);font-weight:700;text-decoration:none}
+
+/* Hero */
+.hero{padding:44px 0 56px}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr .9fr}}
+.hero p.sub{font-size:1.15rem;color:var(--texto)}
+.hero img{border-radius:var(--raio);box-shadow:0 18px 40px rgba(59,36,24,.18);margin:0 auto;max-width:420px;width:100%}
+.lista-check{list-style:none;padding:0;margin:0 0 24px}
+.lista-check li{padding-left:30px;position:relative;margin-bottom:8px}
+.lista-check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--verde);font-weight:800}
+
+/* Botão */
+.botao{display:inline-block;background:var(--framboesa);color:#fff;text-decoration:none;font-weight:800;
+  font-size:1.1rem;padding:16px 28px;border-radius:12px;box-shadow:0 6px 0 var(--framboesa-escura);
+  transition:transform .08s ease}
+.botao:hover{transform:translateY(1px)}
+.botao:focus-visible{outline:3px solid var(--chocolate);outline-offset:3px}
+.preco-linha{margin-top:14px;font-size:.95rem;color:var(--suave)}
+.preco-linha strong{color:var(--chocolate);font-size:1.15rem}
+
+/* Para quem é */
+.duas{display:grid;gap:20px}
+@media(min-width:760px){.duas{grid-template-columns:1fr 1fr}}
+.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:24px}
+.cartao.nao{background:#fff8f6}
+.cartao ul{margin:0;padding-left:20px}
+.cartao li{margin-bottom:8px}
+
+/* Livros */
+.livros{display:grid;gap:22px}
+@media(min-width:900px){.livros{grid-template-columns:repeat(3,1fr)}}
+.livro{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.livro .capa{aspect-ratio:3/4;overflow:hidden;background:#f3ebe1}
+.livro .capa img{width:100%;height:100%;object-fit:cover;object-position:top}
+.livro .corpo{padding:20px;flex:1}
+.livro .meta{font-size:.85rem;color:var(--suave);margin-bottom:10px}
+.livro ul{padding-left:18px;margin:0;font-size:.95rem}
+.livro li{margin-bottom:5px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:99px;color:#fff;margin-bottom:10px}
+.t1{background:var(--framboesa)} .t2{background:var(--verde)} .t3{background:var(--azul)}
+.capa-texto{display:flex;flex-direction:column;justify-content:center;height:100%;padding:28px;
+  background:linear-gradient(160deg,#fff1f3,#fde6ea);text-align:center}
+.capa-texto .grande{font-size:2.2rem;font-weight:900;color:var(--framboesa);line-height:1}
+.capa-texto .peq{color:var(--chocolate);font-weight:700;margin-top:6px}
+
+/* Por dentro */
+.dentro{display:grid;gap:22px}
+@media(min-width:760px){.dentro{grid-template-columns:1fr 1fr}}
+figure{margin:0;background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:14px}
+figure img{border:1px solid var(--linha);border-radius:8px}
+figcaption{font-size:.9rem;color:var(--suave);margin-top:10px}
+
+/* Exemplo de conta */
+.conta{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:24px;max-width:620px}
+.conta table{width:100%;border-collapse:collapse;font-size:.98rem}
+.conta td{padding:7px 0;border-bottom:1px dashed var(--linha)}
+.conta td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.conta tr.total td{font-weight:800;color:var(--chocolate);border-bottom:none;padding-top:12px}
+
+/* Compra */
+.passos{counter-reset:p;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+@media(min-width:760px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passos li{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:20px 20px 20px 64px;position:relative}
+.passos li::before{counter-increment:p;content:counter(p);position:absolute;left:20px;top:18px;width:30px;height:30px;
+  border-radius:50%;background:var(--chocolate);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.95rem}
+
+/* Oferta */
+.oferta{background:var(--chocolate);color:#f6ece2;border-radius:20px;padding:36px 28px;text-align:center;max-width:680px;margin:0 auto}
+.oferta h2{color:#fff}
+.oferta .valor{font-size:3rem;font-weight:900;color:#fff;line-height:1;margin:10px 0}
+.oferta ul{list-style:none;padding:0;margin:20px auto;max-width:420px;text-align:left}
+.oferta li{padding:6px 0 6px 28px;position:relative;border-bottom:1px solid rgba(255,255,255,.12)}
+.oferta li::before{content:"✓";position:absolute;left:0;color:#9fd8a8;font-weight:800}
+.oferta .botao{background:#fff;color:var(--framboesa);box-shadow:0 6px 0 #d9c8b8}
+.oferta small{display:block;margin-top:16px;color:#d8c6b6}
+
+/* FAQ */
+details{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:700;color:var(--chocolate);cursor:pointer}
+details p{margin:12px 0 0}
+
+footer{padding:36px 0 90px;font-size:.88rem;color:var(--suave);text-align:center}
+footer p{max-width:720px;margin:0 auto 10px}
+
+/* Botão fixo no celular */
+.fixo{position:fixed;left:0;right:0;bottom:0;background:var(--papel);border-top:1px solid var(--linha);
+  padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;z-index:10}
+.fixo span{font-weight:800;color:var(--chocolate)}
+.fixo .botao{padding:11px 18px;font-size:1rem;box-shadow:0 4px 0 var(--framboesa-escura)}
+@media(min-width:860px){.fixo{display:none}footer{padding-bottom:36px}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <span class="marca">Biblioteca de Ebooks Digitais</span>
+    <a class="mini" href="#oferta">Ver o pacote · R$ 19,00</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">Para quem faz bolo e quer vender</span>
+      <h1>Receitas, custos e divulgação: o básico para organizar a sua venda de bolos</h1>
+      <p class="sub">Um pacote com <strong>3 e-books em PDF</strong> para quem está começando a vender bolos, ou já vende e quer colocar a casa em ordem. Linguagem simples, direto no celular.</p>
+      <ul class="lista-check">
+        <li><strong>12 receitas</strong> de bolos doces, salgados e para dietas especiais</li>
+        <li>Como <strong>calcular o custo</strong> de cada bolo e chegar ao <strong>preço de venda</strong></li>
+        <li>Como <strong>divulgar</strong> nas redes sociais e <strong>atender bem</strong> para o cliente voltar</li>
+        <li><strong>Bônus:</strong> planilha que calcula o custo e o preço de venda do seu bolo</li>
+      </ul>
+      <a class="botao" href="https://pay.kiwify.com.br/R8OKYs1">Quero os 3 e-books</a>
+      <p class="preco-linha"><strong>R$ 19,00</strong> · pagamento único · acesso imediato</p>
+    </div>
+    <div>
+      <img src="pacote.jpg" alt="Capa do pacote com os 3 e-books: Receitas de Bolo Para Vender, Gestão de Negócios e Como Vender Bolos" width="600" height="799">
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="faixa">
+  <div class="wrap">
+    <span class="rotulo">Antes de comprar</span>
+    <h2>Para quem este pacote é (e para quem não é)</h2>
+    <p>Preferimos ser claros desde o começo, para você comprar sabendo exatamente o que vai receber.</p>
+    <div class="duas">
+      <div class="cartao">
+        <h3>É para você se…</h3>
+        <ul>
+          <li>Faz bolo em casa e quer <strong>começar a vender</strong> com mais segurança.</li>
+          <li>Já vende, mas <strong>não sabe direito quanto lucra</strong> em cada bolo.</li>
+          <li>Quer ideias de receitas simples e baratas para <strong>montar ou ampliar o cardápio</strong>.</li>
+          <li>Tem dúvida sobre <strong>como divulgar</strong> no Instagram, no Facebook e no WhatsApp.</li>
+          <li>Quer entender o básico de <strong>alvará sanitário, CNPJ e higiene</strong> antes de crescer.</li>
+        </ul>
+      </div>
+      <div class="cartao nao">
+        <h3>Não é para você se…</h3>
+        <ul>
+          <li>Procura um <strong>curso em vídeo</strong>: os materiais são PDFs para leitura.</li>
+          <li>Quer aprender <strong>decoração avançada</strong> (pasta americana, bolo de andares): não ensinamos técnica de confeitaria artística.</li>
+          <li>Já tem uma confeitaria estruturada, com equipe e processos definidos: o conteúdo é de nível iniciante a intermediário.</li>
+          <li>Espera uma <strong>promessa de faturamento</strong>: nenhum material garante resultado financeiro. O resultado depende do seu trabalho.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OS 3 LIVROS -->
+<section>
+  <div class="wrap">
+    <span class="rotulo">O que vem no pacote</span>
+    <h2>3 e-books, cada um com um papel no seu negócio</h2>
+    <p>São cerca de <strong>140 páginas</strong> no total, divididas em três temas: <strong>fazer</strong>, <strong>organizar</strong> e <strong>vender</strong>.</p>
+    <div class="livros">
+
+      <article class="livro">
+        <div class="capa">
+          <div class="capa-texto">
+            <div class="grande">12</div>
+            <div class="peq">receitas para vender</div>
+            <p style="margin-top:14px;font-size:.9rem">Doces, salgadas, sem glúten, sem lactose e veganas, com cálculo de custo de exemplo.</p>
+          </div>
+        </div>
+        <div class="corpo">
+          <span class="tag t1">Fazer</span>
+          <h3>Receitas de Bolo Para Vender</h3>
+          <div class="meta">59 páginas · 15 capítulos</div>
+          <ul>
+            <li>Bolo de cenoura com chocolate, laranja e fubá com goiabada</li>
+            <li>Salgados: milho verde, batata com queijo e carne moída</li>
+            <li>6 receitas para dietas especiais</li>
+            <li>Cálculo de custo passo a passo (ex.: bolo de cenoura por R$ 7,25)</li>
+            <li>Preço de bolos sob encomenda, conservação, equipamentos e erros comuns</li>
+            <li>Checklist final para começar</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="livro">
+        <div class="capa"><img src="gestao.jpg" alt="Capa do e-book Gestão de Negócios Para Quem Vende Bolos" loading="lazy" width="520" height="735"></div>
+        <div class="corpo">
+          <span class="tag t2">Organizar</span>
+          <h3>Gestão de Negócios Para Quem Vende Bolos</h3>
+          <div class="meta">62 páginas · 14 capítulos</div>
+          <ul>
+            <li>Custos fixos e variáveis: o que entra na conta de cada bolo</li>
+            <li>Como calcular o preço com margem de lucro (com exemplo)</li>
+            <li>Fluxo de caixa, orçamento e reserva para meses fracos</li>
+            <li>Licenças: CNPJ, alvará sanitário e normas de higiene</li>
+            <li>Atendimento, reclamações e fidelização</li>
+            <li>Como medir se o negócio está indo bem</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="livro">
+        <div class="capa"><img src="vender.jpg" alt="Capa do e-book Como Vender Bolos e Conquistar Clientes" loading="lazy" width="520" height="964"></div>
+        <div class="corpo">
+          <span class="tag t3">Vender</span>
+          <h3>Como Vender Bolos e Conquistar Clientes</h3>
+          <div class="meta">15 capítulos · leitura curta e direta</div>
+          <ul>
+            <li>Como conhecer o seu público e se diferenciar na sua região</li>
+            <li>Estratégias de preço, promoções e combos</li>
+            <li>Instagram, Facebook, fotos e conteúdo que chama atenção</li>
+            <li>Apresentação, embalagem e atendimento</li>
+            <li>Parcerias com cafés, feiras e influenciadores locais</li>
+            <li>Metas para os próximos meses</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- POR DENTRO -->
+<section class="faixa">
+  <div class="wrap">
+    <span class="rotulo">Sem surpresa</span>
+    <h2>Veja como são as páginas por dentro</h2>
+    <p>Estas são páginas reais dos e-books, do jeito que você vai receber.</p>
+    <div class="dentro">
+      <figure>
+        <img src="dentro-receitas.jpg" alt="Página do capítulo Receitas de Bolos Doces, com ingredientes do bolo de cenoura" loading="lazy" width="460" height="690">
+        <figcaption>Receitas de Bolo Para Vender · capítulo 4, “Receitas de Bolos Doces”</figcaption>
+      </figure>
+      <figure>
+        <img src="dentro-gestao.jpg" alt="Página sobre precificação, com o exemplo do bolo de chocolate" loading="lazy" width="460" height="651">
+        <figcaption>Gestão de Negócios · capítulo 4, “Precificação: como calcular o preço justo”</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- EXEMPLO -->
+<section>
+  <div class="wrap">
+    <span class="rotulo">Um exemplo do conteúdo</span>
+    <h2>Quanto custa, de verdade, o seu bolo de cenoura?</h2>
+    <p>Muita gente cobra “no olho” e descobre depois que estava trabalhando de graça. No e-book de receitas, a conta é feita item por item:</p>
+    <div class="conta">
+      <table>
+        <tr><td>300 g de cenoura</td><td>R$ 1,50</td></tr>
+        <tr><td>200 g de açúcar</td><td>R$ 0,80</td></tr>
+        <tr><td>200 g de farinha de trigo</td><td>R$ 1,25</td></tr>
+        <tr><td>3 ovos</td><td>R$ 1,50</td></tr>
+        <tr><td>100 ml de óleo</td><td>R$ 0,50</td></tr>
+        <tr><td>Fermento em pó</td><td>R$ 0,20</td></tr>
+        <tr><td>Energia do forno</td><td>R$ 1,00</td></tr>
+        <tr><td>Embalagem</td><td>R$ 0,50</td></tr>
+        <tr class="total"><td>Custo total do bolo</td><td>R$ 7,25</td></tr>
+      </table>
+      <p style="margin:14px 0 0;font-size:.9rem;color:var(--suave)">Valores de exemplo do próprio e-book. Os preços dos ingredientes mudam de cidade para cidade: o e-book ensina o método para você fazer a conta com os preços da sua região.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS -->
+<section class="faixa">
+  <div class="wrap">
+    <span class="rotulo">Bônus incluído</span>
+    <h2>Planilha de Custo e Preço do Bolo</h2>
+    <div class="duas">
+      <div>
+        <p>Junto com os 3 e-books, você recebe uma <strong>planilha pronta</strong> para fazer a conta do seu próprio bolo:</p>
+        <ul class="lista-check">
+          <li>Os ingredientes mais comuns <strong>já vêm escritos</strong>, com o tamanho do pacote</li>
+          <li>Você só digita <strong>quanto pagou</strong> e <strong>quanto usou</strong> no bolo</li>
+          <li>Coloca o gasto com gás ou luz e com a embalagem</li>
+          <li>A planilha mostra <strong>quanto o bolo custa</strong> e <strong>3 sugestões de preço</strong>, do bolo inteiro e da fatia</li>
+        </ul>
+        <p style="font-size:.95rem;color:var(--suave)">Feita para quem nunca usou planilha: letra grande, as contas travadas para não apagar sem querer e um <strong>guia com imagens, passo a passo</strong>. Funciona no computador e no celular (Excel ou Planilhas Google). Vem com um exemplo preenchido: o bolo de cenoura do e-book.</p>
+      </div>
+      <div class="conta" style="max-width:none">
+        <table>
+          <tr><td>Total dos ingredientes</td><td>R$ 5,75</td></tr>
+          <tr><td>Energia + embalagem</td><td>R$ 1,50</td></tr>
+          <tr class="total"><td>Custo total do bolo</td><td>R$ 7,25</td></tr>
+          <tr><td>Preço mínimo (lucro de 50%)</td><td>R$ 10,88</td></tr>
+          <tr><td>Preço bom (lucro de 80%)</td><td>R$ 13,05</td></tr>
+          <tr class="total"><td>Preço ótimo (lucro de 100%)</td><td>R$ 14,50</td></tr>
+        </table>
+        <p style="margin:12px 0 0;font-size:.85rem;color:var(--suave)">Exemplo da própria planilha, com os valores do e-book. Use os preços da sua cidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section>
+  <div class="wrap">
+    <span class="rotulo">Como funciona</span>
+    <h2>Da compra à leitura em poucos minutos</h2>
+    <ol class="passos">
+      <li><strong>Você paga pela Kiwify</strong>, plataforma de pagamento segura, por Pix, cartão ou boleto.</li>
+      <li><strong>Recebe o acesso por e-mail</strong> logo após a confirmação do pagamento. No Pix e no cartão, costuma ser na hora.</li>
+      <li><strong>Lê no celular, tablet ou computador</strong>, pela área de membros, e pode baixar os PDFs.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="oferta">
+      <h2>Os 3 e-books por um único pagamento</h2>
+      <div class="valor">R$ 19,00</div>
+      <p>Menos do que o preço de um bolo simples.</p>
+      <ul>
+        <li>Receitas de Bolo Para Vender</li>
+        <li>Gestão de Negócios Para Quem Vende Bolos</li>
+        <li>Como Vender Bolos e Conquistar Clientes</li>
+        <li><strong>Bônus:</strong> Planilha do Preço do Bolo + guia passo a passo</li>
+        <li>Acesso imediato e PDFs para baixar</li>
+      </ul>
+      <a class="botao" href="https://pay.kiwify.com.br/R8OKYs1">Comprar agora por R$ 19,00</a>
+      <small>Pagamento processado pela Kiwify. Pelo Código de Defesa do Consumidor, compras feitas pela internet podem ser canceladas em até 7 dias.</small>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faixa">
+  <div class="wrap" style="max-width:760px">
+    <span class="rotulo">Dúvidas frequentes</span>
+    <h2>Perguntas antes de comprar</h2>
+    <details><summary>É um curso em vídeo?</summary><p>Não. São 3 e-books em PDF, para ler no celular, no tablet ou no computador.</p></details>
+    <details><summary>Serve para quem nunca vendeu bolo?</summary><p>Sim. O conteúdo foi pensado para quem está começando: explica desde como calcular o custo de um bolo até como divulgar para as primeiras clientes.</p></details>
+    <details><summary>Já vendo bolos. Vai me ajudar?</summary><p>Ajuda principalmente se você ainda não controla custos, não tem um preço bem calculado ou quer organizar a divulgação. Se você já tem uma confeitaria com equipe e processos definidos, boa parte do conteúdo vai ser revisão.</p></details>
+    <details><summary>As receitas ensinam decoração?</summary><p>Não. As receitas são de bolos simples e caseiros, pensados para vender no dia a dia. Decoração artística não faz parte do pacote.</p></details>
+    <details><summary>Vou ganhar dinheiro com isso?</summary><p>Não prometemos faturamento. Os e-books dão o caminho e as ferramentas: receitas, conta de custo e preço, ideias de divulgação. O resultado depende da sua dedicação, da sua região e do seu produto.</p></details>
+    <details><summary>Preciso de CNPJ para vender bolos?</summary><p>O e-book de gestão explica o que é o CNPJ, o alvará sanitário e a licença de funcionamento. As exigências mudam de cidade para cidade, então confirme com a prefeitura e a vigilância sanitária da sua região.</p></details>
+    <details><summary>Como recebo o material?</summary><p>Depois que o pagamento é confirmado, a Kiwify envia o acesso para o seu e-mail. Os e-books ficam na área de membros, e você pode baixar os PDFs.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Biblioteca de Ebooks Digitais</strong></p>
+    <p>Os e-books trazem orientações gerais e exemplos de valores para fins de aprendizado. Preços de ingredientes e exigências sanitárias variam por região. Este produto não garante resultados financeiros.</p>
+    <p>Este site não faz parte do Facebook nem da Meta Platforms, Inc.</p>
+  </div>
+</footer>
+
+<div class="fixo">
+  <span>3 e-books · R$ 19,00</span>
+  <a class="botao" href="https://pay.kiwify.com.br/R8OKYs1">Comprar</a>
+</div>
+
+</body>
+</html>
